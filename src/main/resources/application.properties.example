@@ -1,0 +1,6 @@
+shopee.host=https://openplatform.sandbox.test-stable.shopee.sg
+shopee.partner-id=YOUR_PARTNER_ID_HERE
+shopee.partner-key=YOUR_PARTNER_KEY_HERE
+shopee.redirect-url=https://YOUR_DOMAIN_HERE/shopee/callback
+shopee.token-file=shopee_tokens.json
+server.port=8080

@@ -1,0 +1,7 @@
+target/
+*.log
+shopee_tokens.json
+src/main/resources/application.properties
+.env
+.idea/
+.vscode/
